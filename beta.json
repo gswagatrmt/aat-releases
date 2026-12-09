@@ -1,9 +1,9 @@
 {
- "version": "8.3.7",
- "package": "https://raw.githubusercontent.com/gswagatrmt/aat-releases/main/zips/auto-alt-text-ocr-ai-v8.3.7.zip",
- "sha256": "eacdc16df8263ba4c4583686d9258669a009d9043c3c6101c498cced2f166bb7",
+ "version": "8.3.8",
+ "package": "https://raw.githubusercontent.com/gswagatrmt/aat-releases/main/zips/auto-alt-text-ocr-ai-v8.3.8.zip",
+ "sha256": "8a213d1cc45865bab3a265fef0d04d3e3b06322ca0e515700f2a4f785cb9b57f",
  "requires": "5.2",
  "requires_php": "7.0",
  "published": "2026-12-09",
- "changelog": "<h4>Version 8.3.7</h4><h4>New</h4><ul><li><strong>Swap images to WebP in content</strong> (Image Compression): changes the JPG and PNG addresses stored in your pages, posts, page-builder data and settings to the WebP copy beside each file, for every size WordPress made. Only files that have a WebP copy are changed and the originals stay, so nothing can go missing. The responsive sizes WordPress adds when a page is shown follow the WebP copies too.</li><li>Before it starts it checks that your server delivers the WebP copies. It runs on the Fix Redirections engine: a dry run first, progress you can pause and resume, and every change saved in Undo History.</li><li>Deleting the WebP copies is refused while your content still points at them; undo the swap first.</li></ul>"
+ "changelog": "<h4>Version 8.3.8</h4><h4>Fixed</h4><ul><li><strong>Swap images to WebP in content</strong> no longer stops part-way on larger sites. It now reads your posts, page-builder data (Elementor, ACF, WooCommerce), term meta and settings directly in small batches, finds every JPG and PNG address from your uploads folder, and swaps only those whose WebP copy exists. It rests between batches as long as each batch took, so the server stays responsive.</li><li>The swap has its own progress bar and a <strong>Stop</strong> button. After a real run, Elementor's generated CSS is rebuilt so background images switch too.</li><li>Fix Redirections: a <strong>Stop</strong> button beside Pause ends a run for good (Pause still lets you resume).</li></ul>"
 }
