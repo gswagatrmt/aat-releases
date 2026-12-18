@@ -1,9 +1,9 @@
 {
- "version": "8.4.0",
- "package": "https://raw.githubusercontent.com/gswagatrmt/aat-releases/main/zips/auto-alt-text-ocr-ai-v8.4.0.zip",
- "sha256": "5a646f1336c068abea97923121408d2978c93e9262fc0c10bc4aa443bd024aa7",
+ "version": "8.4.3",
+ "package": "https://raw.githubusercontent.com/gswagatrmt/aat-releases/main/zips/auto-alt-text-ocr-ai-v8.4.3.zip",
+ "sha256": "a54bd006e35c3089757a752fea9fa132f22c154c2cd74e9fe5ca5ec6057a0f7c",
  "requires": "5.2",
  "requires_php": "7.0",
- "published": "2026-12-09",
- "changelog": "<h4>Version 8.4.0</h4><h4>New</h4><ul><li><strong>Also swap images that have an AVIF copy</strong> (Swap images to WebP in content): unticked by default, so an image that already has an AVIF copy keeps its JPG / PNG address and the smaller AVIF file is still served. Tick it to swap those to WebP as well. It applies to both the content swap and \"Serve WebP for media-library images\".</li></ul>"
+ "published": "2026-12-18",
+ "changelog": "<h4>Version 8.4.3</h4><h4>New</h4><ul><li><strong>Clean up unused originals</strong> (Image tools): after swapping images to WebP, finds the JPG / PNG originals that nothing on the site uses any more and moves them to <code>uploads/aat-unused/</code>. An image is kept if its media-library ID or the name of any of its sizes appears anywhere in the database (every table, including other plugins') or in the active theme's files, and only files with a WebP or AVIF copy are moved. Includes a dry run, Stop, <strong>Restore all</strong>, and a separate, confirmed <strong>Delete moved files permanently</strong>. If a moved image is ever requested, visitors and the media library get its WebP / AVIF copy. Deleting all WebP / AVIF copies is refused while originals are moved.</li></ul><h4>Fixed</h4><ul><li><strong>Convert media library</strong>: a format this server cannot make (for example AVIF) is no longer shown ticked and greyed out at the same time, which made it impossible to untick.</li></ul>"
 }
