@@ -1,9 +1,9 @@
 {
- "version": "8.4.3",
- "package": "https://raw.githubusercontent.com/gswagatrmt/aat-releases/main/zips/auto-alt-text-ocr-ai-v8.4.3.zip",
- "sha256": "a54bd006e35c3089757a752fea9fa132f22c154c2cd74e9fe5ca5ec6057a0f7c",
+ "version": "8.4.6",
+ "package": "https://raw.githubusercontent.com/gswagatrmt/aat-releases/main/zips/auto-alt-text-ocr-ai-v8.4.6.zip",
+ "sha256": "3bee0fb0cdbd11e6a856fb881d47983aedd0a57ea3fe0421eeb62eeb1ff34d4d",
  "requires": "5.2",
  "requires_php": "7.0",
- "published": "2026-12-18",
- "changelog": "<h4>Version 8.4.3</h4><h4>New</h4><ul><li><strong>Clean up unused originals</strong> (Image tools): after swapping images to WebP, finds the JPG / PNG originals that nothing on the site uses any more and moves them to <code>uploads/aat-unused/</code>. An image is kept if its media-library ID or the name of any of its sizes appears anywhere in the database (every table, including other plugins') or in the active theme's files, and only files with a WebP or AVIF copy are moved. Includes a dry run, Stop, <strong>Restore all</strong>, and a separate, confirmed <strong>Delete moved files permanently</strong>. If a moved image is ever requested, visitors and the media library get its WebP / AVIF copy. Deleting all WebP / AVIF copies is refused while originals are moved.</li></ul><h4>Fixed</h4><ul><li><strong>Convert media library</strong>: a format this server cannot make (for example AVIF) is no longer shown ticked and greyed out at the same time, which made it impossible to untick.</li></ul>"
+ "published": "2026-12-23",
+ "changelog": "<h4>Version 8.4.6</h4><h4>Improved</h4><ul><li><strong>Per-page link fixes keep going on a slow server or a weak connection.</strong> A batch that gets no answer (dropped connection, timeout, overloaded server, proxy error) is tried again up to 5 times, waiting 10, 20, then 30 seconds, instead of ending the run. A batch sent twice is never run twice: the second request gets the result of the first, so a page is never written twice.</li><li><strong>Lighter on the server.</strong> One batch runs at a time, and the tool now pauses between batches for as long as the last batch took (up to 15 seconds), so the server is idle at least half the time during a long run.</li><li><strong>Clear reasons when a run stops</strong>, for example \"your login session expired - reload this page\", \"blocked by a firewall or security plugin (HTTP 403)\" or \"the server is overloaded or timed out (HTTP 504)\", instead of \"network error\".</li></ul>"
 }
