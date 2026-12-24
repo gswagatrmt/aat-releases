@@ -1,9 +1,9 @@
 {
- "version": "8.2.0",
- "package": "https://raw.githubusercontent.com/gswagatrmt/aat-releases/main/zips/auto-alt-text-ocr-ai-v8.2.0.zip",
- "sha256": "2d87b49a1299b17cc91bd5461c4048ae930e728ea04d3e4a8585762f1c5688d5",
+ "version": "8.4.8",
+ "package": "https://raw.githubusercontent.com/gswagatrmt/aat-releases/main/zips/auto-alt-text-ocr-ai-v8.4.8.zip",
+ "sha256": "b3f776e0bdf16f492bd534f317c1f56d4ec10b341a0fef111d8254752b54de11",
  "requires": "5.2",
  "requires_php": "7.0",
- "published": "2026-11-20",
- "changelog": "<h4>Version 8.2.0</h4><h4>Fixed</h4><p>* Fixed several minor bugs.</p><p>* Fixed an issue where some images were skipped during bulk processing.</p><h4>Improved</h4><p>* Improved stability and performance.</p>"
+ "published": "2026-12-24",
+ "changelog": "<h4>Version 8.4.8</h4><h4>Fixed</h4><ul><li><strong>WPML / Polylang: a regional address now changes that regional copy only.</strong> <code>/cn/shop/</code> in the Bulk URL Drafter / Publisher / Undrafter means the <code>/cn/</code> copy. Before, when both copies used the same slug, the original page could be matched instead.</li><li>When that language has no copy, the row says so (\"NOT FOUND: no \"cn\" version of this page\") and nothing is changed. The original is never used in its place.</li><li>The same applies to the bulk title / description, robots and canonical tools, for pages, posts, products and categories, and to languages in a folder, on their own domain or in <code>?lang=</code>.</li><li>Undraft finds regional copies that are drafts.</li></ul><h4>Improved</h4><ul><li><strong>\"Include the translated versions\" follows your list:</strong> an original page brings all its copies, including languages hidden from visitors. A regional address stays on its own.</li><li>A Language column in the results shows which copy each row is, before you apply.</li></ul>"
 }
