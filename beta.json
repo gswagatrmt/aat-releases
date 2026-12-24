@@ -1,9 +1,9 @@
 {
- "version": "8.4.6",
- "package": "https://raw.githubusercontent.com/gswagatrmt/aat-releases/main/zips/auto-alt-text-ocr-ai-v8.4.6.zip",
- "sha256": "3bee0fb0cdbd11e6a856fb881d47983aedd0a57ea3fe0421eeb62eeb1ff34d4d",
+ "version": "8.4.8",
+ "package": "https://raw.githubusercontent.com/gswagatrmt/aat-releases/main/zips/auto-alt-text-ocr-ai-v8.4.8.zip",
+ "sha256": "b3f776e0bdf16f492bd534f317c1f56d4ec10b341a0fef111d8254752b54de11",
  "requires": "5.2",
  "requires_php": "7.0",
- "published": "2026-12-23",
- "changelog": "<h4>Version 8.4.6</h4><h4>Improved</h4><ul><li><strong>Per-page link fixes keep going on a slow server or a weak connection.</strong> A batch that gets no answer (dropped connection, timeout, overloaded server, proxy error) is tried again up to 5 times, waiting 10, 20, then 30 seconds, instead of ending the run. A batch sent twice is never run twice: the second request gets the result of the first, so a page is never written twice.</li><li><strong>Lighter on the server.</strong> One batch runs at a time, and the tool now pauses between batches for as long as the last batch took (up to 15 seconds), so the server is idle at least half the time during a long run.</li><li><strong>Clear reasons when a run stops</strong>, for example \"your login session expired - reload this page\", \"blocked by a firewall or security plugin (HTTP 403)\" or \"the server is overloaded or timed out (HTTP 504)\", instead of \"network error\".</li></ul>"
+ "published": "2026-12-24",
+ "changelog": "<h4>Version 8.4.8</h4><h4>Fixed</h4><ul><li><strong>WPML / Polylang: a regional address now changes that regional copy only.</strong> <code>/cn/shop/</code> in the Bulk URL Drafter / Publisher / Undrafter means the <code>/cn/</code> copy. Before, when both copies used the same slug, the original page could be matched instead.</li><li>When that language has no copy, the row says so (\"NOT FOUND: no \"cn\" version of this page\") and nothing is changed. The original is never used in its place.</li><li>The same applies to the bulk title / description, robots and canonical tools, for pages, posts, products and categories, and to languages in a folder, on their own domain or in <code>?lang=</code>.</li><li>Undraft finds regional copies that are drafts.</li></ul><h4>Improved</h4><ul><li><strong>\"Include the translated versions\" follows your list:</strong> an original page brings all its copies, including languages hidden from visitors. A regional address stays on its own.</li><li>A Language column in the results shows which copy each row is, before you apply.</li></ul>"
 }
